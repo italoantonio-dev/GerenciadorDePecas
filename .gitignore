@@ -1,0 +1,20 @@
+# Build output
+target/
+build/
+dist/
+
+# NetBeans project files
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+nbactions.xml
+
+# IDE
+*.iml
+.idea/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
